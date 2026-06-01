@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tours por Perú - Agencia de Turismo</title>
+    <style>
+        :root {
+            --peru-red: #D91A2A;
+            --peru-dark: #2B2D42;
+            --peru-light: #F4F4F9;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--peru-light);
+            color: var(--peru-dark);
+        }
+
+        header {
+            background-color: var(--peru-red);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+        }
+
+        .creditos {
+            font-style: italic;
+            font-size: 0.9rem;
+            margin-top: 5px;
+            opacity: 0.9;
+        }
+
+        nav {
+            background-color: var(--peru-dark);
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            background-color: var(--peru-red);
+            border-radius: 4px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        /* Sección Destinos */
+        .destinos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1-fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .destino-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .destino-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .destino-info {
+            padding: 20px;
+        }
+
+        .destino-info h3 {
+            margin-top: 0;
+            color: var(--peru-red);
+        }
+
+        /* Sección Formulario */
+        .reserva-section {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            margin-top: 40px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: var(--peru-red);
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        button:hover {
+            background-color: #b31420;
+        }
+
+        footer {
+            background-color: var(--peru-dark);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>TOURS POR PERÚ</h1>
+        <div class="creditos">Creado por: Marco Quispe Sullasi & Orlando Conde Quispillo</div>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#destinos">Destinos Turísticos</a>
+        <a href="#reservas">Reservar Cita</a>
+    </nav>
+
+    <div class="container">
+        
+        <section id="inicio" style="text-align: center; padding: 40px 0;">
+            <h2>Descubre la magia del Perú</h2>
+            <p style="font-size: 1.2rem; max-width: 800px; margin: 0 auto; color: #555;">
+                Te invitamos a explorar paisajes inolvidables, desde la majestuosidad de Machu Picchu hasta las misteriosas líneas de Nazca. Vive una experiencia cultural, gastronómica y de aventura única en el mundo.
+            </p>
+        </section>
+
+        <section id="destinos">
+            <h2 style="border-bottom: 3px solid var(--peru-red); padding-bottom: 10px;">Nuestros Destinos Destacados</h2>
+            
+            <div class="destinos-grid">
+                <div class="destino-card">
+                    <div class="destino-info">
+                        <h3>Machu Picchu (Cusco)</h3>
+                        <p>Visita la impresionante e histórica ciudadela inca, una de las maravillas del mundo moderno. Perfecta para amantes de la historia y el trekking.</p>
+                    </div>
+                </div>
+
+                <div class="destino-card">
+                    <div class="destino-info">
+                        <h3>Líneas de Nazca (Ica)</h3>
+                        <p>Sobrevuela los enormes e increíbles geoglifos grabados en el desierto peruano que continúan siendo un misterio para la arqueología.</p>
+                    </div>
+                </div>
+
+                <div class="destino-card">
+                    <div class="destino-info">
+                        <h3>Lago Titicaca (Puno)</h3>
+                        <p>Navega por el lago navegable más alto del mundo y convive con las comunidades locales en las islas flotantes de los Uros.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reservas" class="reserva-section">
+            <h2 style="color: var(--peru-red); margin-top: 0;">Reserva tu Cita / Consulta de Tour</h2>
+            <p>Completa el siguiente formulario para agendar una asesoría personalizada con Marco u Orlando y armar el viaje de tus sueños.</p>
+            
+            <form action="#" method="POST" onsubmit="alert('¡Gracias! Tu solicitud de cita ha sido enviada con éxito. Nos comunicaremos contigo pronto.'); return false;">
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="correo">Correo Electrónico:</label>
+                    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefono">Teléfono / WhatsApp:</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="Ej. +51 987 654 321" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="destino">Destino de Interés:</label>
+                    <select id="destino" name="destino">
+                        <option value="cusco">Machu Picchu (Cusco)</option>
+                        <option value="nazca">Líneas de Nazca (Ica)</option>
+                        <option value="titicaca">Lago Titicaca (Puno)</option>
+                        <option value="otro">Otro destino / Full Day</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="fecha">Fecha sugerida para la cita:</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Detalles adicionales (Pasajeros, dudas, etc.):</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos un poco más sobre el viaje que planeas..."></textarea>
+                </div>
+
+                <button type="submit">Solicitar Reserva de Cita</button>
+            </form>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 TOURS POR PERÚ. Todos los derechos reservados.</p>
+        <p>Desarrollado con orgullo por <strong>Marco Quispe Sullasi</strong> & <strong>Orlando Conde Quispillo</strong></p>
+    </footer>
+
+</body>
+</html>
